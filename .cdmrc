@@ -6,7 +6,7 @@ tabs:
   - P4_Customer/src/main/java/com/model/Customer.java
 
 run-button: >
-  cd P4_Customer && mvn spring-boot:run
+  cd /home/damner/code/P4_Customer && mvn spring-boot:run
 
 terminals:
   - cd P4_Customer && mvn spring-boot:run
