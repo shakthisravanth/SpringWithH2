@@ -9,7 +9,7 @@ run-button: >
   cd /home/damner/code/P4_Customer && mvn spring-boot:run
 
 terminals:
-  - cd P4_Customer && mvn spring-boot:run
+  - cd /home/damner/code/P4_Customer && mvn spring-boot:run
 
 playground-view: browser
 project-name: P4_Customer
